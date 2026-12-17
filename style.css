@@ -30,7 +30,7 @@ nav {
 
 .li-nav:hover {
   background-color: grey;
-  transition: .5s ease-in-out;
+  transition: .2s ease-in-out;
   transition-delay: .1s;
   border-radius: 8px;
 }
